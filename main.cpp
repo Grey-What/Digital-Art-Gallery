@@ -33,5 +33,19 @@ int main() {
   gallery.addArtwork(move(digitalDream));
 
   gallery.displayGallery();
+
+  Exhibition exhibition;
+  exhibition.addToExhibition(&gallery.artworks[0]);
+  exhibition.addToExhibition(&gallery.artworks[2]);
+  cout << "\nExhibition Artworks:\n";
+  exhibition.showExhibition();
+
+  cout << "\nSelling Artwork with ID 4...\n";
+  gallery.sellArtwork(4);
+
+  cout << "\nUpdated Gallery:\n";
+  gallery.displayGallery();
+
+
   return 0;
 }
