@@ -24,5 +24,6 @@ int main() {
   printObject(auctionTransfer);
   printObject(starryNight);
 
+  Artwork theScream("The Scream", "Edvard Munch", 3, "tempera", 1500000);
   return 0;
 }

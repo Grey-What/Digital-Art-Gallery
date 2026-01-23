@@ -13,7 +13,7 @@ public:
   bool sold;
 
   Artwork(string artTitle, string artistFullName, int artworkId,
-          string artworkMedium, double artworkPrice, bool soldStatus);
+          string artworkMedium, double artworkPrice, bool soldStatus = false);
   Artwork() = delete;
 
   Artwork(const Artwork&);
