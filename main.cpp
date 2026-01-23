@@ -5,16 +5,24 @@
 #include <iomanip>
 using namespace std;
 
+void printObject(Artwork& art) {
+  cout << "ID: " << art.id << endl;
+  cout << "Title: " << art.title << endl;
+  cout << "Artist: " << art.artistName << endl;
+  cout << "Medium: " << art.medium << endl;
+  cout << "Price: $" << art.price << endl;
+}
+
 int main() {
-  cout << fixed << setprecision(0);
-  Artwork Sunflowers("Sunflowers", "Vincent van Gogh", 1, "oil painting", 1200000, false);
+  cout << fixed << setprecision(0);;
+  Artwork starryNight("Stary Night", "Vincent van Gogh", 2, "oil painting", 1000000, false);
 
-  cout << "ID: " << Sunflowers.id << ", ";
-  cout << "Title: " << Sunflowers.title << ", ";
-  cout << "Artist: " << Sunflowers.artistName << ", ";
-  cout << "Medium: " << Sunflowers.medium << ", ";
-  cout << "Price: $" << Sunflowers.price << "\n";
-
+  Artwork GalleryCopy(starryNight); // Copy constructor
+  Artwork artworkForTransfer = move(starryNight);
+  Artwork auctionTransfer(artworkForTransfer);
+  printObject(GalleryCopy);
+  printObject(auctionTransfer);
+  printObject(starryNight);
 
   return 0;
 }

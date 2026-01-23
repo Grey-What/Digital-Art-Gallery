@@ -16,9 +16,9 @@ public:
           string artworkMedium, double artworkPrice, bool soldStatus);
   Artwork() = delete;
 
-  void copyArtwork(const Artwork&);
+  Artwork(const Artwork&);
 
-  void moveArtwork(Artwork&&);
+  Artwork(Artwork&&);
 
   void markAsSold();
 };
