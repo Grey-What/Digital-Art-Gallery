@@ -1,4 +1,5 @@
-#pragma once
+#ifndef ARTWORK_H
+#define ARTWORK_H
 
 #include <string>
 using namespace std;
@@ -22,3 +23,5 @@ public:
 
   void markAsSold();
 };
+
+#endif

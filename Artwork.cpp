@@ -6,7 +6,7 @@
 
 // Constructor implementation to avoid empty fields
 Artwork::Artwork(string artTitle, string artistFullName, int artworkId,
-                 string artworkMedium, double artworkPrice, bool soldStatus=false)
+                 string artworkMedium, double artworkPrice, bool soldStatus)
     : title(artTitle), artistName(artistFullName), id(artworkId),
       medium(artworkMedium), price(artworkPrice), sold(soldStatus) {}
 void Artwork::markAsSold() {

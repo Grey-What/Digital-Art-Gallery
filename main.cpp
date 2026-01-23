@@ -14,7 +14,9 @@ void printObject(Artwork& art) {
 }
 
 int main() {
-  cout << fixed << setprecision(0);;
+  cout << fixed << setprecision(0);
+  Gallery gallery;
+  Artwork sunflowers("Sunflowers", "Vincent van Gogh", 1, "oil painting", 2000000, false);
   Artwork starryNight("Stary Night", "Vincent van Gogh", 2, "oil painting", 1000000, false);
 
   Artwork GalleryCopy(starryNight); // Copy constructor
@@ -25,5 +27,11 @@ int main() {
   printObject(starryNight);
 
   Artwork theScream("The Scream", "Edvard Munch", 3, "tempera", 1500000);
+  Artwork digitalDream("Digital Dream", "Alice Doe", 4, "digital", 5000);
+  gallery.addArtwork(move(sunflowers));
+  gallery.addArtwork(move(theScream));
+  gallery.addArtwork(move(digitalDream));
+
+  gallery.displayGallery();
   return 0;
 }
